@@ -1,0 +1,17 @@
+{
+  "name": "runamber",
+  "metadata": {
+    "description": "Review LinkedIn buying signals and unanswered replies in your Amber workspace."
+  },
+  "owner": {
+    "name": "Eliott Attlan EI",
+    "email": "support@runamber.com"
+  },
+  "plugins": [
+    {
+      "name": "amber",
+      "source": "./plugins/amber",
+      "description": "Review LinkedIn buying signals and unanswered replies in your Amber workspace."
+    }
+  ]
+}

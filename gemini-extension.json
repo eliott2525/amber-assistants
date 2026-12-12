@@ -1,0 +1,9 @@
+{
+  "name": "amber",
+  "version": "1.1.0",
+  "mcpServers": {
+    "amber": {
+      "httpUrl": "https://mcp.runamber.com/mcp"
+    }
+  }
+}

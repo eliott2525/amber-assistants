@@ -1,0 +1,21 @@
+{
+  "name": "amber",
+  "version": "1.1.0",
+  "description": "Review LinkedIn buying signals and unanswered replies in your Amber workspace.",
+  "author": {
+    "name": "Eliott Attlan EI",
+    "email": "support@runamber.com"
+  },
+  "homepage": "https://runamber.com",
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://runamber.com/ai-assistants",
+  "supportUrl": "https://runamber.com/ai-assistants",
+  "privacyPolicyUrl": "https://runamber.com/privacy",
+  "termsOfServiceUrl": "https://runamber.com/terms",
+  "mcpServers": {
+    "amber": {
+      "type": "http",
+      "url": "https://mcp.runamber.com/mcp"
+    }
+  }
+}

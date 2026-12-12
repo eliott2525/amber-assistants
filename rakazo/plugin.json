@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "amber",
+  "version": "1.1.0",
+  "description": "Review LinkedIn buying signals and unanswered replies in your Amber workspace.",
+  "author": {
+    "name": "Eliott Attlan EI",
+    "email": "support@runamber.com"
+  },
+  "homepage": "https://runamber.com/ai-assistants"
+}
