@@ -4,7 +4,7 @@ Turn one anonymous sale into a buyer profile, or use your Amber workspace to rev
 
 ## Install
 
-Choose one method. Each command lets you review the source before installation.
+Review the source and choose one method.
 
 | Client | Install |
 | --- | --- |
@@ -20,7 +20,7 @@ The Skills CLI installs instructions only. Connect the server separately for wor
 Use the [setup guide](https://runamber.com/ai-assistants) to add the remote server at `https://mcp.runamber.com/mcp`. Approve your own Amber sign-in. Ask for a workspace summary to check the connection. For clients without compatible OAuth, create a separate Read only key in Amber and use a protected Bearer token field. Keep credentials out of chats, files and URLs.
 
 - In Claude Code, load the extracted Claude plugin with `claude --plugin-dir /absolute/path/to/extracted-folder` or install from the local distribution with `/plugin marketplace add /absolute/path/to/distribution` and `/plugin install amber@runamber`. Use `/mcp` to sign in.
-- For Gemini CLI, use `gemini extensions install /absolute/path/to/extracted-extension`. Review the server before approving. If OAuth registration is unavailable, use a client with compatible sign-in.
+- If Gemini CLI cannot clone the repository, run `git clone https://github.com/eliott2525/amber-assistants.git` and then `gemini extensions install ./amber-assistants`. Review the server before approving. If OAuth registration is unavailable, use a client with compatible sign-in.
 - In Rakazo, preview the public repository's `rakazo` folder before adding the server and skills to one bot. Use Sign in or the Advanced access token field. Confirm the server address and review the permissions.
 
 ## Try it
