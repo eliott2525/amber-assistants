@@ -1,5 +1,7 @@
 # Amber
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-eliott2525-amber-assistants-547b5d03/badge.svg)](https://www.tensorblock.co/mcp/servers/github-eliott2525-amber-assistants-547b5d03)
+
 Turn one anonymous sale into a buyer profile, or use your Amber workspace to review dated LinkedIn activity, unanswered conversations and the performance of your signals. The buyer profile exercise runs in chat. An active plan is required for lead and inbox tools.
 
 ## Install
